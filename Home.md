@@ -1,10 +1,6 @@
 # LRlauncher
-
-## Why?  
-In a CD/CD environment it is necessary to fully automate testing. This tool is a wrapper or the glue to automate processes which otherwise should be executed manually.
-
-## What?
-LRlauncher is a Windows executable with an ini file.
-
-##When to use?
-When you are wanting to 
+Tool for performance test pipelining:
+- running LoadRunner load tests from command prompt or CI tool like Jenkins
+- sending start, keepalive and end test events to targets-io
+- running LR2Graphite to export metrics to Graphite (so implicitely to targets-io)
+- validate requirements of test result via targets-io  
