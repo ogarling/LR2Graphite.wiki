@@ -4,3 +4,5 @@ Tool for performance test pipelining:
 - sending start, keepalive and end test events to targets-io
 - running LR2Graphite to export metrics to Graphite (so implicitely to targets-io)
 - validate requirements of test result via targets-io  
+
+In a CD/CD environment it is necessary to fully automate testing. This tool is a wrapper or the glue to automate processes which otherwise should be executed manually.
