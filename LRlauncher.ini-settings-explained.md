@@ -1,1 +1,21 @@
 LRlauncher.ini
+
+> [LoadRunner]
+LRpath=C:\Program Files (x86)\HP\LoadRunner\bin\wlrun.exe
+TimeoutDefault=90
+
+[Graphite]
+GraphiteHost=<IP>
+GraphitePort=2003
+
+[targets-io]
+Host=<IP>
+Port=10003
+ProductName=LOADRUNNER
+DashboardName=LOAD
+ProductRelease=1.0
+RampUpPeriod=10
+
+[LR2Graphite]
+TimeZoneOffset=-1
+> 
