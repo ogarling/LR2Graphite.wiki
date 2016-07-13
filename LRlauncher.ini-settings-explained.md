@@ -1,8 +1,8 @@
 LRlauncher.ini
 
 > [LoadRunner]
-LRpath=C:\Program Files (x86)\HP\LoadRunner\bin\wlrun.exe
-TimeoutDefault=90
+> LRpath=C:\Program Files (x86)\HP\LoadRunner\bin\wlrun.exe
+> TimeoutDefault=90
 
 [Graphite]
 GraphiteHost=<IP>
