@@ -1,4 +1,9 @@
-LRlauncher errorlevels:
+### LR2Graphite
+
+0 = OK  
+1 = generic error
+
+### LRlauncher 
 
 0 = OK  
 1 = generic error  
