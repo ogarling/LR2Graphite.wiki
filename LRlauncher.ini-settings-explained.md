@@ -1,18 +1,18 @@
 ### LoadRunner section
-LRpath=C:\Program Files (x86)\HP\LoadRunner\bin\wlrun.exe  
-TimeoutDefault=90  
+LRpath=C:\Program Files (x86)\HP\LoadRunner\bin\wlrun.exe (path to LoadRunner controller executable to be run with command line options
+TimeoutDefault=90 (timeout periode in minutes in which testruns should be finished otherwise there will be assumed something went wrong with LoadRunner
 
 ### Graphite section
-GraphiteHost=<IP>  
-GraphitePort=2003  
+GraphiteHost=<IP> (Graphite IP address or host name)  
+GraphitePort=2003 (Graphite port number)  
 
 ### targets-io section
-Host=<IP>  
-Port=10003  
-ProductName=LOADRUNNER  
-DashboardName=LOAD  
-ProductRelease=1.0  
-RampUpPeriod=10  
+Host=<IP> (Targets-io IP address or host name) 
+Port=10003 (Targets-io port number)  
+ProductName=LOADRUNNER (existing product in Targets-io)  
+DashboardName=LOAD (existing dashboard in above specified product)  
+ProductRelease=1.0 (release number to be used to group testruns)  
+RampUpPeriod=10 (value in minutes used for benchmarking: rampup period specified will be left out benchmark calculations)   
 
 ### LR2Graphite section
-TimeZoneOffset=-1  
+TimeZoneOffset=-1 (optional parameter to correct timezone incompatibility issues)
