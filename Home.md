@@ -7,3 +7,5 @@ Tool for performance test pipelining:
 - validate requirements of test result via targets-io  
 
 In a CD/CD environment it is necessary to fully automate (performance) testing. This tool is a wrapper or the glue to automate processes which otherwise should be executed manually.
+
+Next: [Prerequisites](https://github.com/ogarling/LR2Graphite/wiki/1.-Prerequisites)
