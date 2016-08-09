@@ -1,5 +1,5 @@
 ### LoadRunner section
-LRpath=C:\Program Files (x86)\HP\LoadRunner\bin\wlrun.exe (path to LoadRunner controller executable to be run with command line options  
+LRpath=C:\Program Files (x86)\HP\LoadRunner\bin\wlrun.exe (path to LoadRunner controller executable to be run with command line options)  
 TimeoutDefault=90 (timeout periode in minutes in which testruns should be finished otherwise the assumption is that something went wrong with LoadRunner)  
 
 ### Graphite section
@@ -7,7 +7,7 @@ GraphiteHost=<IP> (Graphite IP address or host name)
 GraphitePort=2003 (Graphite port number)  
 
 ### Targets-io section
-Host=<IP> (Targets-io IP address or host name) 
+Host=<IP> (Targets-io IP address or host name)  
 Port=10003 (Targets-io port number)  
 ProductName=LOADRUNNER (existing product in Targets-io)  
 DashboardName=LOAD (existing dashboard in above specified product)  
