@@ -15,4 +15,4 @@ ProductRelease=1.0 (release number to be used to group testruns)
 RampUpPeriod=10 (value in minutes used for benchmarking: rampup period specified will be left out benchmark calculations)   
 
 ### LR2Graphite section
-TimeZoneOffset=-1 (optional parameter to correct timezone incompatibility issues)
+TimeZoneOffset=-1 (optional parameter to correct timezone differences between LoadRunner and Graphite timestamps)
