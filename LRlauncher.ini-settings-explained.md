@@ -1,6 +1,6 @@
 ### LoadRunner section
-LRpath=C:\Program Files (x86)\HP\LoadRunner\bin\wlrun.exe (path to LoadRunner controller executable to be run with command line options
-TimeoutDefault=90 (timeout periode in minutes in which testruns should be finished otherwise there will be assumed something went wrong with LoadRunner
+LRpath=C:\Program Files (x86)\HP\LoadRunner\bin\wlrun.exe (path to LoadRunner controller executable to be run with command line options  
+TimeoutDefault=90 (timeout periode in minutes in which testruns should be finished otherwise there will be assumed something went wrong with LoadRunner)  
 
 ### Graphite section
 GraphiteHost=<IP> (Graphite IP address or host name)  
