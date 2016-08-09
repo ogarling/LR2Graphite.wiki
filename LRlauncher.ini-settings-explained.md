@@ -6,7 +6,7 @@ TimeoutDefault=90 (timeout periode in minutes in which testruns should be finish
 GraphiteHost=<IP> (Graphite IP address or host name)  
 GraphitePort=2003 (Graphite port number)  
 
-### targets-io section
+### Targets-io section
 Host=<IP> (Targets-io IP address or host name) 
 Port=10003 (Targets-io port number)  
 ProductName=LOADRUNNER (existing product in Targets-io)  
