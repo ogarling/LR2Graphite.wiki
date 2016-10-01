@@ -1,5 +1,5 @@
 # Targets-io LRlauncher
-## (Targets-io helper tool for automating LR2Graphite)
+## ([Targets-io](https://github.com/dmoll1974/targets-io) helper tool for automating LR2Graphite)
 Tool for performance test pipelining:
 - running LoadRunner load tests from command prompt or CI tool like Jenkins
 - sending start, keepalive and end test events to Targets-io
