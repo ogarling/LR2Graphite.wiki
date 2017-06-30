@@ -5,7 +5,7 @@ TimeoutDefault=90 (timeout periode in minutes in which testruns should be finish
 ### Graphite section
 GraphiteHost=x.x.x.x (Graphite IP address or host name)  
 GraphitePort=2003 (Graphite port number)  
-UseSSL=1 (Use SSL? default is 1: yes)
+UseSSL=1 (Use SSL? default is 1: yes)  
 UserProxy=0 (Use default configured proxy? default is 0: no)
 
 ### Targets-io section
